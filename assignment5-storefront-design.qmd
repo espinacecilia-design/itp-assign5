@@ -1,0 +1,85 @@
+---
+title: "Assignment 5: Storefront Design and Customer Experience"
+subtitle: "Little Legs Pet Co — CPP Farm Store Omnichannel Consulting Project"
+author: "Cecilia Espina"
+date: today
+format:
+  html:
+    toc: true
+    toc-location: left
+    embed-resources: true
+    theme: cosmo
+    number-sections: true
+---
+
+## Purpose
+
+This assignment improves the design and customer experience of the Little Legs Pet Co Shopify storefront, including the homepage, product pages, and collection pages, to create a more polished and customer friendly shopping experience.
+
+## Homepage Improvement
+
+::: {.panel-tabset}
+
+## Before
+
+![Homepage before improvements](homepage-before.png){#fig-home-before width="90%"}
+
+## After
+
+![Homepage after improvements](homepage-after.png){#fig-home-after width="90%"}
+
+## Mobile View
+
+![Mobile homepage layout](homepage-mobile-1.png){#fig-home-mobile-1 width="60%"}
+
+![Mobile homepage, full scroll](homepage-mobile-2.png){#fig-home-mobile-2 width="60%"}
+
+:::
+
+::: {.callout-note}
+The updated homepage in @fig-home-after replaces the original tagline with warmer, pet focused copy, and organizes the page into clear labeled sections ("Shop by Collection," "Complete Your Pup's Look with Accessories") that guide customers toward products.
+:::
+
+## Product Page Improvement
+
+::: {.panel-tabset}
+
+## Product Page 1
+
+![Dachshund Dental Chews product page](product-page-1.png){#fig-product-1 width="90%"}
+
+## Product Page 2
+
+<!-- Add your second improved product page screenshot here -->
+![Second product page](product-page-2.png){#fig-product-2 width="90%"}
+
+:::
+
+## Collection Page Improvement
+
+![Accessories & Toys collection page](collection-page.png){#fig-collection width="90%"}
+
+## Customer Experience Improvements
+
+I identified and implemented the following three customer experience improvements:
+
+1. **Clearer call to action** — Added a prominent "Shop Now" button directly over the homepage hero image so customers immediately know where to click.
+2. **Mobile friendly layout** — Adjusted the collection and homepage sections to stack cleanly on mobile screens, keeping images, labels, and buttons easy to view and tap (see @fig-home-mobile-1 and @fig-home-mobile-2).
+3. **New homepage sections** — Added "Shop by Collection" and "Complete Your Pup's Look with Accessories" sections so customers can browse by category directly from the homepage instead of relying only on the top navigation.
+
+## Customer Journey Reflection
+
+<!-- Paste your customer journey paragraph below -->
+
+A customer arrives on the Little Legs Pet Co homepage and is immediately greeted by a large hero banner reading "Our Newest Collection" with a clear "Shop Now" call to action layered right over the image, along with a promotional banner at the very top of the page announcing a sale. As they scroll, they see a short brand statement paragraph followed by homepage sections organized by category, "Shop by Collection" and "Complete Your Pup's Look with Accessories," each with a labeled image linking directly to that grouping of products. If a customer clicks into the Accessories and Toys collection page, they land on a clean grid layout with three products, each showing a sale badge, price, and original price, along with filters on the left for narrowing by availability and price range. Clicking into an individual product, such as the Dachshund Dental Chews, brings the customer to a detailed page with a large product image, price with the sale price highlighted, quantity selector, and both Add to Cart and Buy It Now buttons, along with an expandable Details section explaining the product benefits and specifications. This flow, homepage to collection to product to purchase, gives the customer a clear, guided path with a consistent visual style at every step.
+
+## CPP Farm Store Application Reflection
+
+<!-- Paste your CPP Farm Store reflection paragraph below -->
+
+CPP Farm Store should consider a similarly guided homepage layout that immediately tells visitors what the store offers and directs them toward featured products or seasonal collections through a clear call to action, rather than relying on visitors to search on their own. Organizing the homepage into labeled sections, such as by product category or by what is currently in season, would help first time visitors quickly find what they are looking for without needing prior knowledge of the store's offerings. On product and collection pages, the Farm Store should prioritize clear pricing, high quality photography, and simple navigation tools like filters, since these give customers confidence in what they are buying and make browsing multiple items easier. Finally, since many customers will browse on their phones, CPP Farm Store needs a layout that adapts cleanly to mobile screens, with sections stacking vertically and buttons remaining easy to tap, so the shopping experience stays smooth regardless of device.
+
+## Appendix
+
+- GitHub Repository: [View on GitHub](PASTE REPO URL HERE)
+- GitHub Pages: [View live site](PASTE PUBLISHED SITE URL HERE)
